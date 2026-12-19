@@ -241,9 +241,7 @@
             text-align: left;
         }
 
-        .book-accordion-header:hover {
-            background: #F8FAFC;
-        }
+        .book-accordion-header:hover { background: #F8FAFC; }
 
         .book-header-left {
             display: flex;
@@ -259,9 +257,7 @@
             color: var(--crimson);
         }
 
-        .book-accordion:nth-child(even) .book-title-text {
-            color: var(--navy);
-        }
+        .book-accordion:nth-child(even) .book-title-text { color: var(--navy); }
 
         .book-meta-pill {
             font-size: 0.72rem;
@@ -285,17 +281,8 @@
             color: var(--primary);
         }
 
-        .book-accordion-body {
-            display: none;
-            padding: 0 14px 16px;
-            border-top: 1px solid #F1F5F9;
-        }
-
-        .book-accordion.open .book-accordion-body {
-            display: block;
-            padding-top: 14px;
-            animation: fadeUp 0.2s ease;
-        }
+        .book-accordion-body { display: none; padding: 0 14px 16px; border-top: 1px solid #F1F5F9; }
+        .book-accordion.open .book-accordion-body { display: block; padding-top: 14px; animation: fadeUp 0.2s ease; }
 
         .tests-grid {
             display: grid;
@@ -303,13 +290,8 @@
             gap: 10px;
         }
 
-        @media (min-width: 640px) {
-            .tests-grid { grid-template-columns: repeat(3, 1fr); gap: 12px; }
-        }
-
-        @media (min-width: 860px) {
-            .tests-grid { grid-template-columns: repeat(5, 1fr); }
-        }
+        @media (min-width: 640px) { .tests-grid { grid-template-columns: repeat(3, 1fr); gap: 12px; } }
+        @media (min-width: 860px) { .tests-grid { grid-template-columns: repeat(5, 1fr); } }
 
         .test-card {
             background: #FFFFFF;
@@ -320,10 +302,7 @@
             transition: transform 0.18s var(--btn-ease), box-shadow 0.18s var(--btn-ease);
         }
 
-        .test-card:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 8px 18px rgba(15, 23, 42, 0.08);
-        }
+        .test-card:hover { transform: translateY(-2px); box-shadow: 0 8px 18px rgba(15, 23, 42, 0.08); }
 
         .test-card-header {
             padding: 10px 12px;
@@ -334,14 +313,12 @@
             background: #F8FAFC;
         }
 
-        .test-card-links {
-            padding: 8px;
-            display: flex;
-            flex-direction: column;
-            gap: 6px;
-        }
+        .test-card-links { padding: 8px; display: flex; flex-direction: column; gap: 6px; }
 
         .test-skill-link {
+            width: 100%;
+            background: #F8FAFC;
+            border: 1px solid transparent;
             text-decoration: none;
             font-size: 0.83rem;
             font-weight: 600;
@@ -352,8 +329,8 @@
             align-items: center;
             justify-content: space-between;
             gap: 6px;
-            background: #F8FAFC;
-            border: 1px solid transparent;
+            cursor: pointer;
+            text-align: left;
             transition: all 0.18s var(--btn-ease);
         }
 
@@ -377,14 +354,41 @@
             opacity: 0.65;
         }
 
-        .test-skill-link i.status-dot {
-            font-size: 0.66rem;
-            color: var(--emerald);
+        .test-skill-link i.status-dot { font-size: 0.66rem; color: var(--emerald); }
+        .test-skill-link.disabled i.status-dot { color: #CBD5E1; }
+
+        /* ADMIN ACCORDION / TEST TAHRIRLASH BLOKI */
+        .admin-test-editor-toggle {
+            width: 100%;
+            background: #F8FAFC;
+            border: 1.5px solid #CBD5E1;
+            border-radius: 13px;
+            padding: 12px 14px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            cursor: pointer;
+            font-size: 0.9rem;
+            font-weight: 800;
+            color: var(--ink);
+            margin-bottom: 10px;
         }
 
-        .test-skill-link.disabled i.status-dot {
-            color: #CBD5E1;
+        .admin-test-editor-toggle:hover { background: #EFF6FF; border-color: #93C5FD; }
+        .admin-test-editor-toggle i.chev { transition: transform 0.22s var(--btn-ease); color: var(--muted); }
+        .admin-test-editor.open .admin-test-editor-toggle i.chev { transform: rotate(180deg); color: var(--primary); }
+
+        .admin-test-editor-body {
+            display: none;
+            background: #F8FAFC;
+            border: 1px solid #E2E8F0;
+            border-radius: 14px;
+            padding: 14px;
+            margin-bottom: 14px;
         }
+
+        .admin-test-editor.open .admin-test-editor-body { display: block; animation: fadeUp 0.2s ease; }
 
         /* BOSHQA BO'LIMLAR */
         .cert-marquee-box {
@@ -835,14 +839,14 @@
             z-index: 1500;
             justify-content: center;
             align-items: center;
-            padding: 16px;
+            padding: 14px;
         }
 
         .viewer-modal.open { display: flex; }
 
         .viewer-box {
             width: 100%;
-            max-width: 660px;
+            max-width: 960px;
             background: #111827;
             border: 1px solid rgba(255, 255, 255, 0.12);
             border-radius: 18px;
@@ -897,16 +901,17 @@
 
         .viewer-stage {
             width: 100%;
-            max-height: 75vh;
+            height: 78vh;
+            min-height: 420px;
             background: #050811;
             display: flex;
             align-items: center;
             justify-content: center;
         }
 
-        .viewer-stage img { width: 100%; max-height: 74vh; object-fit: contain; display: block; }
-        .viewer-stage video { width: 100%; max-height: 74vh; display: block; background: #000000; }
-        .viewer-stage iframe { width: 100%; height: 62vh; min-height: 320px; border: none; display: block; }
+        .viewer-stage img { width: 100%; height: 100%; object-fit: contain; display: block; }
+        .viewer-stage video { width: 100%; height: 100%; display: block; background: #000000; }
+        .viewer-stage iframe { width: 100%; height: 100%; border: none; display: block; background: #FFFFFF; }
 
         .toast {
             display: none;
@@ -1024,7 +1029,7 @@
         <div id="page-books" class="page">
             <div class="hero-heading">
                 <h2>CEFR Listening va Reading kitoblar</h2>
-                <p>Book 1 – Book 5 (har birida 10 tadan test). Kerakli kitobni ochib, Listening yoki Reading ustiga bosing</p>
+                <p>Book 1 – Book 5 (har birida 10 tadan test). Testlar shu saytning ichida ochiladi</p>
             </div>
             <div id="books-container" class="books-list-wrap"></div>
         </div>
@@ -1104,7 +1109,7 @@
 
                     <div class="form-group">
                         <label>1. Qaysi kitobni tahrirlamoqchisiz?</label>
-                        <select id="adm-book-select" class="form-control" onchange="syncBookAdminFields()">
+                        <select id="adm-book-select" class="form-control" onchange="onBookSelectChange()">
                             <option value="0">Book 1</option>
                             <option value="1">Book 2</option>
                             <option value="2">Book 3</option>
@@ -1123,38 +1128,52 @@
 
                     <hr style="margin: 14px 0; border: 0; border-top: 1px solid var(--border);">
 
-                    <div class="form-group">
-                        <label>2. Qaysi testga link kiritmoqchisiz?</label>
-                        <select id="adm-test-select" class="form-control" onchange="syncBookTestLinks()">
-                            <option value="0">Test 1</option>
-                            <option value="1">Test 2</option>
-                            <option value="2">Test 3</option>
-                            <option value="3">Test 4</option>
-                            <option value="4">Test 5</option>
-                            <option value="5">Test 6</option>
-                            <option value="6">Test 7</option>
-                            <option value="7">Test 8</option>
-                            <option value="8">Test 9</option>
-                            <option value="9">Test 10</option>
-                        </select>
+                    <!-- Yig'ilib-ochiladigan test havola bloki -->
+                    <div id="admin-test-editor" class="admin-test-editor">
+                        <button type="button" class="admin-test-editor-toggle" onclick="toggleAdminTestEditor()">
+                            <span id="admin-test-editor-label">
+                                <i class="fa-solid fa-link" style="color:var(--emerald);"></i> Test linkini qo'shish / o'zgartirish
+                            </span>
+                            <i class="fa-solid fa-chevron-down chev"></i>
+                        </button>
+
+                        <div class="admin-test-editor-body">
+                            <div class="form-group">
+                                <label>2. Qaysi testga link kiritmoqchisiz?</label>
+                                <select id="adm-test-select" class="form-control" onchange="syncBookTestLinks()">
+                                    <option value="0">Test 1</option>
+                                    <option value="1">Test 2</option>
+                                    <option value="2">Test 3</option>
+                                    <option value="3">Test 4</option>
+                                    <option value="4">Test 5</option>
+                                    <option value="5">Test 6</option>
+                                    <option value="6">Test 7</option>
+                                    <option value="7">Test 8</option>
+                                    <option value="8">Test 9</option>
+                                    <option value="9">Test 10</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label><i class="fa-solid fa-headphones" style="color:var(--primary);"></i> Listening test havolasi (link)</label>
+                                <input type="text" id="adm-test-listening" class="form-control" placeholder="https://... (Listening test linki)">
+                            </div>
+
+                            <div class="form-group">
+                                <label><i class="fa-solid fa-book-open" style="color:var(--emerald);"></i> Reading test havolasi (link)</label>
+                                <input type="text" id="adm-test-reading" class="form-control" placeholder="https://... (Reading test linki)">
+                            </div>
+
+                            <div style="display:flex; gap:8px;">
+                                <button type="button" class="btn btn-success" onclick="saveBookTestLinks()">
+                                    <i class="fa-solid fa-check"></i> Shu test havolalarini saqlash
+                                </button>
+                                <button type="button" class="btn btn-danger" onclick="closeAdminTestEditor()">Yopish</button>
+                            </div>
+                        </div>
                     </div>
 
-                    <div class="form-group">
-                        <label><i class="fa-solid fa-headphones" style="color:var(--primary);"></i> Listening test havolasi (link)</label>
-                        <input type="text" id="adm-test-listening" class="form-control" placeholder="https://... (Listening test linki)">
-                    </div>
-
-                    <div class="form-group">
-                        <label><i class="fa-solid fa-book-open" style="color:var(--emerald);"></i> Reading test havolasi (link)</label>
-                        <input type="text" id="adm-test-reading" class="form-control" placeholder="https://... (Reading test linki)">
-                    </div>
-
-                    <button type="button" class="btn btn-success" onclick="saveBookTestLinks()">
-                        <i class="fa-solid fa-check"></i> Shu test havolalarini saqlash
-                    </button>
-
-                    <hr style="margin: 16px 0; border: 0; border-top: 1px solid var(--border);">
-                    <p class="hint-note" style="margin-bottom:8px;"><b>Tanlangan kitobdagi holat:</b></p>
+                    <p class="hint-note" style="margin-bottom:8px;"><b>Tanlangan kitobdagi holat (qalamni bosib testni oching):</b></p>
                     <div id="adm-book-summary"></div>
                 </div>
 
@@ -1324,7 +1343,7 @@
                 <div id="viewerTitle" class="viewer-title">Media</div>
                 <div class="viewer-actions">
                     <a id="viewerExternalLink" href="#" target="_blank" rel="noopener noreferrer" class="viewer-ext-link" style="display:none;">
-                        <i class="fa-solid fa-arrow-up-right-from-square"></i> Havola
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i> Tashqi oyna
                     </a>
                     <button type="button" class="viewer-close" onclick="closeViewer()" aria-label="Yopish">
                         <i class="fa-solid fa-xmark"></i>
@@ -1405,7 +1424,8 @@
         let db = JSON.parse(JSON.stringify(initialDB));
         let idbPromise = null;
         let lastKnownSignature = '';
-        let openBookIndex = 0; // Accordion: Book 1 boshida ochiq
+        let openBookIndex = 0;
+        let isTestEditorOpen = true;
 
         function normalizeBooks(rawBooks) {
             const defaults = createDefaultBooks();
@@ -1560,6 +1580,11 @@
             return /^https?:\/\//i.test(trimmed) ? trimmed : `https://${trimmed}`;
         }
 
+        function escapeJsSingle(str) {
+            return String(str || '').replace(/\\/g, '\\\\').replace(/'/g, "\\'");
+        }
+
+        /* KITOBLAR ACCORDION */
         function toggleBookAccordion(bIdx) {
             openBookIndex = (openBookIndex === bIdx) ? -1 : bIdx;
             renderBooksSection();
@@ -1574,18 +1599,20 @@
                 const cardsHtml = book.tests.map((test, tIdx) => {
                     const hasL = Boolean(test.listening);
                     const hasR = Boolean(test.reading);
+                    const lTitle = escapeJsSingle(`${book.title} — Test ${tIdx + 1} (Listening)`);
+                    const rTitle = escapeJsSingle(`${book.title} — Test ${tIdx + 1} (Reading)`);
                     return `
                         <div class="test-card">
                             <div class="test-card-header">Test ${tIdx + 1}</div>
                             <div class="test-card-links">
-                                <a class="test-skill-link ${hasL ? '' : 'disabled'}" ${hasL ? `href="${test.listening}" target="_blank" rel="noopener noreferrer"` : ''}>
+                                <button type="button" class="test-skill-link ${hasL ? '' : 'disabled'}" ${hasL ? `onclick="openInAppViewer('link', '${encodeURIComponent(test.listening)}', '${lTitle}', '${encodeURIComponent(test.listening)}')"` : 'disabled'}>
                                     <span><i class="fa-solid fa-headphones"></i> Listening</span>
                                     <i class="fa-solid fa-circle status-dot"></i>
-                                </a>
-                                <a class="test-skill-link reading ${hasR ? '' : 'disabled'}" ${hasR ? `href="${test.reading}" target="_blank" rel="noopener noreferrer"` : ''}>
+                                </button>
+                                <button type="button" class="test-skill-link reading ${hasR ? '' : 'disabled'}" ${hasR ? `onclick="openInAppViewer('link', '${encodeURIComponent(test.reading)}', '${rTitle}', '${encodeURIComponent(test.reading)}')"` : 'disabled'}>
                                     <span><i class="fa-solid fa-book-open"></i> Reading</span>
                                     <i class="fa-solid fa-circle status-dot"></i>
-                                </a>
+                                </button>
                             </div>
                         </div>`;
                 }).join('');
@@ -1606,7 +1633,30 @@
             }).join('');
         }
 
-        /* KITOBLAR ADMIN FUNKSIYALARI */
+        /* ADMIN KITOBLAR FUNKSIYALARI */
+        function applyAdminTestEditorState() {
+            const box = document.getElementById('admin-test-editor');
+            const label = document.getElementById('admin-test-editor-label');
+            const tIdx = Number(document.getElementById('adm-test-select').value || 0);
+            if (!box || !label) return;
+            box.classList.toggle('open', isTestEditorOpen);
+            label.innerHTML = `<i class="fa-solid fa-link" style="color:var(--emerald);"></i> Test ${tIdx + 1} linkini qo'shish / o'zgartirish`;
+        }
+
+        function toggleAdminTestEditor() {
+            isTestEditorOpen = !isTestEditorOpen;
+            applyAdminTestEditorState();
+        }
+
+        function closeAdminTestEditor() {
+            isTestEditorOpen = false;
+            applyAdminTestEditorState();
+        }
+
+        function onBookSelectChange() {
+            syncBookAdminFields();
+        }
+
         function syncBookAdminFields() {
             const bIdx = Number(document.getElementById('adm-book-select').value || 0);
             const book = db.books[bIdx];
@@ -1614,6 +1664,7 @@
             document.getElementById('adm-book-title').value = book.title;
             syncBookTestLinks();
             renderBookAdminSummary(bIdx);
+            applyAdminTestEditorState();
         }
 
         function syncBookTestLinks() {
@@ -1622,6 +1673,7 @@
             const test = db.books[bIdx]?.tests?.[tIdx];
             document.getElementById('adm-test-listening').value = test?.listening || '';
             document.getElementById('adm-test-reading').value = test?.reading || '';
+            applyAdminTestEditorState();
         }
 
         function renderBookAdminSummary(bIdx) {
@@ -1644,7 +1696,9 @@
 
         function selectTestForEdit(tIdx) {
             document.getElementById('adm-test-select').value = String(tIdx);
+            isTestEditorOpen = true;
             syncBookTestLinks();
+            document.getElementById('admin-test-editor').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
             document.getElementById('adm-test-listening').focus();
         }
 
@@ -1670,8 +1724,10 @@
             openBookIndex = bIdx;
             const ok = await saveDB();
             if (ok) {
+                isTestEditorOpen = false;
                 renderBookAdminSummary(bIdx);
-                notify(`${db.books[bIdx].title}, Test ${tIdx + 1} saqlandi!`);
+                applyAdminTestEditorState();
+                notify(`${db.books[bIdx].title}, Test ${tIdx + 1} saqlandi va yopildi`);
             }
         }
 
@@ -1707,7 +1763,7 @@
             else alert("Xatolik: " + r.reason);
         }
 
-        /* VIDEO / MEDIA */
+        /* VIDEO / MEDIA / TEST VIEWER */
         function formatMediaUrl(url) {
             const u = normalizeUrl(url);
             if (!u) return '';
@@ -1758,6 +1814,9 @@
             const stageEl = document.getElementById('viewerStage');
             if (kind === 'image') {
                 stageEl.innerHTML = `<img src="${src}" alt="${title}">`;
+            } else if (kind === 'link') {
+                const embedSrc = formatMediaUrl(src);
+                stageEl.innerHTML = `<iframe src="${embedSrc}" title="${title}" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share; microphone; camera"></iframe>`;
             } else if (isDirectVideoFileSrc(src)) {
                 stageEl.innerHTML = `<video src="${src}" controls autoplay playsinline></video>`;
             } else {
@@ -1833,6 +1892,7 @@
                 admBookSel.innerHTML = db.books.map((b, i) => `<option value="${i}">${b.title}</option>`).join('');
                 admBookSel.value = curVal || '0';
                 renderBookAdminSummary(Number(admBookSel.value || 0));
+                applyAdminTestEditorState();
             }
 
             const certSection = document.getElementById('cert-section');
@@ -1848,7 +1908,7 @@
                 certSection.style.display = 'block';
                 const loopCerts = certs.length === 1 ? [...certs, ...certs, ...certs, ...certs] : [...certs, ...certs];
                 document.getElementById('cert-marquee-track').innerHTML = loopCerts.map(c => `
-                    <div class="cert-slide-item" onclick="openInAppViewer('image', '${encodeURIComponent(c.src)}', '${c.title.replace(/'/g, "\\'")}')">
+                    <div class="cert-slide-item" onclick="openInAppViewer('image', '${encodeURIComponent(c.src)}', '${escapeJsSingle(c.title)}')">
                         <img src="${c.src}" alt="${c.title}">
                         <div class="cert-slide-caption">${c.title}</div>
                     </div>`).join('');
@@ -1860,7 +1920,7 @@
                 videosSection.style.display = 'block';
                 document.getElementById('video-count-pill').textContent = `${videos.length} ta`;
                 document.getElementById('results-videos').innerHTML = videos.map(v => `
-                    <div class="video-result-card" onclick="openInAppViewer('video', '${encodeURIComponent(v.src)}', '${v.title.replace(/'/g, "\\'")}', '${encodeURIComponent(v.rawUrl || '')}')">
+                    <div class="video-result-card" onclick="openInAppViewer('video', '${encodeURIComponent(v.src)}', '${escapeJsSingle(v.title)}', '${encodeURIComponent(v.rawUrl || '')}')">
                         <div class="media-thumb-box">${buildVideoThumb(v.src)}</div>
                         <div class="video-result-title"><i class="fa-solid fa-circle-play"></i> ${v.title}</div>
                     </div>`).join('');
@@ -1872,7 +1932,7 @@
                 groupSection.style.display = 'block';
                 document.getElementById('group-count-pill').textContent = `${groupPhotos.length} ta`;
                 document.getElementById('group-photos-list').innerHTML = groupPhotos.map(g => `
-                    <div class="group-photo-card" onclick="openInAppViewer('image', '${encodeURIComponent(g.src)}', '${g.title.replace(/'/g, "\\'")}')">
+                    <div class="group-photo-card" onclick="openInAppViewer('image', '${encodeURIComponent(g.src)}', '${escapeJsSingle(g.title)}')">
                         <img src="${g.src}" alt="${g.title}">
                         <div class="group-photo-caption"><i class="fa-solid fa-user-group"></i> ${g.title}</div>
                     </div>`).join('');
@@ -1926,7 +1986,7 @@
             const lessonsList = document.getElementById('lessons-list');
             const admLessons = document.getElementById('adm-lessons');
             lessonsList.innerHTML = db.lessons.map(l => `
-                <div class="lesson-big-card" onclick="openInAppViewer('video', '${encodeURIComponent(l.src)}', '${l.title.replace(/'/g, "\\'")}', '${encodeURIComponent(l.rawUrl || '')}')">
+                <div class="lesson-big-card" onclick="openInAppViewer('video', '${encodeURIComponent(l.src)}', '${escapeJsSingle(l.title)}', '${encodeURIComponent(l.rawUrl || '')}')">
                     <div class="lesson-big-thumb">${buildVideoThumb(l.src)}</div>
                     <div class="lesson-big-body">
                         <div class="lesson-big-title">${l.title}</div>
