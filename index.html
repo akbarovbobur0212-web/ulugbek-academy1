@@ -121,12 +121,7 @@
             box-shadow: 0 6px 20px rgba(15, 23, 42, 0.12);
         }
 
-        .brand {
-            display: flex;
-            align-items: center;
-            gap: 11px;
-            min-width: 0;
-        }
+        .brand { display: flex; align-items: center; gap: 11px; min-width: 0; }
 
         .brand-logo {
             width: 40px;
@@ -151,11 +146,7 @@
             text-overflow: ellipsis;
         }
 
-        .brand-sub {
-            font-size: 0.7rem;
-            color: rgba(241, 245, 249, 0.75);
-            font-weight: 500;
-        }
+        .brand-sub { font-size: 0.7rem; color: rgba(241, 245, 249, 0.75); font-weight: 500; }
 
         .admin-btn {
             background: rgba(255, 255, 255, 0.12);
@@ -214,11 +205,7 @@
         }
 
         /* KITOBLAR (ACCORDION + JUMPINTO USLUBIDAGI) SAHIFA */
-        .books-list-wrap {
-            display: flex;
-            flex-direction: column;
-            gap: 12px;
-        }
+        .books-list-wrap { display: flex; flex-direction: column; gap: 12px; }
 
         .book-accordion {
             background: var(--card);
@@ -242,21 +229,8 @@
         }
 
         .book-accordion-header:hover { background: #F8FAFC; }
-
-        .book-header-left {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            min-width: 0;
-        }
-
-        .book-title-text {
-            font-size: 1.12rem;
-            font-weight: 800;
-            letter-spacing: -0.25px;
-            color: var(--crimson);
-        }
-
+        .book-header-left { display: flex; align-items: center; gap: 10px; min-width: 0; }
+        .book-title-text { font-size: 1.12rem; font-weight: 800; letter-spacing: -0.25px; color: var(--crimson); }
         .book-accordion:nth-child(even) .book-title-text { color: var(--navy); }
 
         .book-meta-pill {
@@ -269,27 +243,13 @@
             white-space: nowrap;
         }
 
-        .book-chevron {
-            color: var(--muted);
-            font-size: 0.95rem;
-            transition: transform 0.24s var(--btn-ease);
-            flex-shrink: 0;
-        }
-
-        .book-accordion.open .book-chevron {
-            transform: rotate(180deg);
-            color: var(--primary);
-        }
+        .book-chevron { color: var(--muted); font-size: 0.95rem; transition: transform 0.24s var(--btn-ease); flex-shrink: 0; }
+        .book-accordion.open .book-chevron { transform: rotate(180deg); color: var(--primary); }
 
         .book-accordion-body { display: none; padding: 0 14px 16px; border-top: 1px solid #F1F5F9; }
         .book-accordion.open .book-accordion-body { display: block; padding-top: 14px; animation: fadeUp 0.2s ease; }
 
-        .tests-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 10px;
-        }
-
+        .tests-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
         @media (min-width: 640px) { .tests-grid { grid-template-columns: repeat(3, 1fr); gap: 12px; } }
         @media (min-width: 860px) { .tests-grid { grid-template-columns: repeat(5, 1fr); } }
 
@@ -334,17 +294,8 @@
             transition: all 0.18s var(--btn-ease);
         }
 
-        .test-skill-link:hover {
-            background: rgba(30, 64, 175, 0.09);
-            color: var(--primary);
-            border-color: rgba(30, 64, 175, 0.2);
-        }
-
-        .test-skill-link.reading:hover {
-            background: rgba(4, 120, 87, 0.09);
-            color: var(--emerald);
-            border-color: rgba(4, 120, 87, 0.2);
-        }
+        .test-skill-link:hover { background: rgba(30, 64, 175, 0.09); color: var(--primary); border-color: rgba(30, 64, 175, 0.2); }
+        .test-skill-link.reading:hover { background: rgba(4, 120, 87, 0.09); color: var(--emerald); border-color: rgba(4, 120, 87, 0.2); }
 
         .test-skill-link.disabled {
             color: #94A3B8;
@@ -389,6 +340,23 @@
         }
 
         .admin-test-editor.open .admin-test-editor-body { display: block; animation: fadeUp 0.2s ease; }
+
+        textarea.code-area {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            font-size: 0.78rem;
+            min-height: 120px;
+            resize: vertical;
+            line-height: 1.45;
+            background: #0F172A;
+            color: #E2E8F0;
+            border-color: #334155;
+        }
+
+        textarea.code-area:focus {
+            background: #0F172A;
+            color: #F8FAFC;
+            border-color: #60A5FA;
+        }
 
         /* BOSHQA BO'LIMLAR */
         .cert-marquee-box {
@@ -846,7 +814,7 @@
 
         .viewer-box {
             width: 100%;
-            max-width: 960px;
+            max-width: 980px;
             background: #111827;
             border: 1px solid rgba(255, 255, 255, 0.12);
             border-radius: 18px;
@@ -901,8 +869,8 @@
 
         .viewer-stage {
             width: 100%;
-            height: 78vh;
-            min-height: 420px;
+            height: 80vh;
+            min-height: 440px;
             background: #050811;
             display: flex;
             align-items: center;
@@ -1029,7 +997,7 @@
         <div id="page-books" class="page">
             <div class="hero-heading">
                 <h2>CEFR Listening va Reading kitoblar</h2>
-                <p>Book 1 – Book 5 (har birida 10 tadan test). Testlar shu saytning ichida ochiladi</p>
+                <p>Book 1 – Book 5 (har birida 10 tadan test). Testlar bloklanmasdan shu saytning ichida ochiladi</p>
             </div>
             <div id="books-container" class="books-list-wrap"></div>
         </div>
@@ -1103,13 +1071,13 @@
                     <button class="admin-tab" onclick="switchTab('t-pass', this)">Parol</button>
                 </div>
 
-                <!-- Tab 0: Kitoblar (Listening / Reading) -->
+                <!-- Tab 0: Kitoblar (Listening / Reading HTML kod) -->
                 <div id="t-books" class="admin-section active card">
-                    <h3 style="margin-bottom: 12px; font-size: 1rem;">CEFR Kitoblar va test havolalarini joylash (Book 1–5 × 10 test)</h3>
+                    <h3 style="margin-bottom: 12px; font-size: 1rem;">CEFR Kitoblar — Listening va Reading HTML kod joylash</h3>
 
                     <div class="form-group">
                         <label>1. Qaysi kitobni tahrirlamoqchisiz?</label>
-                        <select id="adm-book-select" class="form-control" onchange="onBookSelectChange()">
+                        <select id="adm-book-select" class="form-control" onchange="syncBookAdminFields()">
                             <option value="0">Book 1</option>
                             <option value="1">Book 2</option>
                             <option value="2">Book 3</option>
@@ -1119,7 +1087,7 @@
                     </div>
 
                     <div class="form-group">
-                        <label>Tanlangan kitob nomi (standart: Book 1, Book 2...)</label>
+                        <label>Kitob nomi (standart: Book 1, Book 2...)</label>
                         <div style="display:flex; gap:8px;">
                             <input type="text" id="adm-book-title" class="form-control" placeholder="Book 1">
                             <button type="button" class="btn btn-primary" style="width:auto; white-space:nowrap;" onclick="saveBookTitle()">Nomni saqlash</button>
@@ -1128,18 +1096,18 @@
 
                     <hr style="margin: 14px 0; border: 0; border-top: 1px solid var(--border);">
 
-                    <!-- Yig'ilib-ochiladigan test havola bloki -->
+                    <!-- Yig'ilib-ochiladigan test HTML bloki -->
                     <div id="admin-test-editor" class="admin-test-editor">
                         <button type="button" class="admin-test-editor-toggle" onclick="toggleAdminTestEditor()">
                             <span id="admin-test-editor-label">
-                                <i class="fa-solid fa-link" style="color:var(--emerald);"></i> Test linkini qo'shish / o'zgartirish
+                                <i class="fa-solid fa-code" style="color:var(--emerald);"></i> Test HTML kodini kiritish / o'zgartirish
                             </span>
                             <i class="fa-solid fa-chevron-down chev"></i>
                         </button>
 
                         <div class="admin-test-editor-body">
                             <div class="form-group">
-                                <label>2. Qaysi testga link kiritmoqchisiz?</label>
+                                <label>2. Qaysi testga HTML kod kiritmoqchisiz?</label>
                                 <select id="adm-test-select" class="form-control" onchange="syncBookTestLinks()">
                                     <option value="0">Test 1</option>
                                     <option value="1">Test 2</option>
@@ -1155,18 +1123,24 @@
                             </div>
 
                             <div class="form-group">
-                                <label><i class="fa-solid fa-headphones" style="color:var(--primary);"></i> Listening test havolasi (link)</label>
-                                <input type="text" id="adm-test-listening" class="form-control" placeholder="https://... (Listening test linki)">
+                                <label><i class="fa-solid fa-headphones" style="color:var(--primary);"></i> Listening test HTML kodi</label>
+                                <textarea id="adm-test-listening-html" class="form-control code-area" placeholder="<!DOCTYPE html>... shu yerga Listening test HTML kodini tashlang"></textarea>
                             </div>
 
                             <div class="form-group">
-                                <label><i class="fa-solid fa-book-open" style="color:var(--emerald);"></i> Reading test havolasi (link)</label>
-                                <input type="text" id="adm-test-reading" class="form-control" placeholder="https://... (Reading test linki)">
+                                <label><i class="fa-solid fa-book-open" style="color:var(--emerald);"></i> Reading test HTML kodi</label>
+                                <textarea id="adm-test-reading-html" class="form-control code-area" placeholder="<!DOCTYPE html>... shu yerga Reading test HTML kodini tashlang"></textarea>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Ixtiyoriy havola (faqat HTML kodi bo'lmasa ishlatiladi)</label>
+                                <input type="text" id="adm-test-listening-url" class="form-control" style="margin-bottom:6px;" placeholder="Listening link (ixtiyoriy)">
+                                <input type="text" id="adm-test-reading-url" class="form-control" placeholder="Reading link (ixtiyoriy)">
                             </div>
 
                             <div style="display:flex; gap:8px;">
                                 <button type="button" class="btn btn-success" onclick="saveBookTestLinks()">
-                                    <i class="fa-solid fa-check"></i> Shu test havolalarini saqlash
+                                    <i class="fa-solid fa-check"></i> Shu testni saqlash va yopish
                                 </button>
                                 <button type="button" class="btn btn-danger" onclick="closeAdminTestEditor()">Yopish</button>
                             </div>
@@ -1181,7 +1155,7 @@
                 <div id="t-results" class="admin-section card">
                     <h3 style="margin-bottom: 12px; font-size: 1rem;">Natija videosi va boshqa natijalarni yuklash</h3>
                     <div class="form-group">
-                        <label>Nimani yuklamoqchisiz? (Adashmaslik uchun aniq tanlang)</label>
+                        <label>Nimani yuklamoqchisiz?</label>
                         <select id="res-type" class="form-control" onchange="toggleResFields()">
                             <option value="video-url">Natija videosi — Havola (YouTube / Instagram / boshqa link)</option>
                             <option value="video-file">Natija videosi — Telefon yoki Kompyuterdan fayl (100 MB gacha)</option>
@@ -1194,21 +1168,21 @@
                         <input type="text" id="res-title" class="form-control" placeholder="Masalan: O'quvchi CEFR B2 natijasi">
                     </div>
                     <div class="form-group" id="res-img-box" style="display:none;">
-                        <label>Rasm fayllari (1 ta yoki ko'p rasm tanlash mumkin)</label>
+                        <label>Rasm fayllari</label>
                         <input type="file" id="res-img-file" class="form-control" accept="image/*" multiple>
                     </div>
                     <div class="form-group" id="res-url-box">
-                        <label>Natija videosi havolasi (YouTube, Instagram yoki boshqa link)</label>
-                        <input type="text" id="res-url-input" class="form-control" placeholder="https://www.instagram.com/reel/... yoki https://youtu.be/...">
+                        <label>Natija videosi havolasi</label>
+                        <input type="text" id="res-url-input" class="form-control" placeholder="https://...">
                     </div>
                     <div class="form-group" id="res-vid-box" style="display:none;">
-                        <label>Natija video fayli (Telefon / Kompyuterdan, 100 MB gacha)</label>
+                        <label>Natija video fayli (100 MB gacha)</label>
                         <input type="file" id="res-vid-file" class="form-control" accept="video/*" multiple>
                     </div>
                     <button type="button" id="add-res-btn" class="btn btn-success" onclick="addResult()"><i class="fa-solid fa-plus"></i> Natijani joylashtirish</button>
 
                     <div id="edit-result-box" class="edit-box" style="display:none;">
-                        <h4 style="font-size:0.9rem; margin-bottom:8px;">Elementni o'zgartirish (tahrirlash)</h4>
+                        <h4 style="font-size:0.9rem; margin-bottom:8px;">Elementni o'zgartirish</h4>
                         <input type="hidden" id="edit-res-id">
                         <div class="form-group">
                             <label>Yangi sarlavha / izoh</label>
@@ -1232,22 +1206,22 @@
                 <div id="t-lessons" class="admin-section card">
                     <h3 style="margin-bottom: 12px; font-size: 1rem;">Dars jarayonidan videolar yuklash</h3>
                     <div class="form-group">
-                        <label>Dars jarayonidan videoni qanday yuklaysiz?</label>
+                        <label>Yuklash usuli</label>
                         <select id="les-mode" class="form-control" onchange="toggleLesFields()">
-                            <option value="url">Dars videosi — Havola (YouTube / Instagram / boshqa link)</option>
-                            <option value="file">Dars videosi — Telefon yoki Kompyuterdan fayl (100 MB gacha)</option>
+                            <option value="url">Dars videosi — Havola</option>
+                            <option value="file">Dars videosi — Fayl (100 MB gacha)</option>
                         </select>
                     </div>
                     <div class="form-group">
-                        <label>Dars jarayoni videosi sarlavhasi</label>
+                        <label>Sarlavha</label>
                         <input type="text" id="les-title" class="form-control" placeholder="Masalan: Speaking amaliy darsi">
                     </div>
                     <div class="form-group" id="les-url-box">
-                        <label>Dars videosi havolasi (YouTube, Instagram yoki boshqa link)</label>
-                        <input type="text" id="les-url-input" class="form-control" placeholder="https://www.instagram.com/reel/... yoki https://youtu.be/...">
+                        <label>Havola</label>
+                        <input type="text" id="les-url-input" class="form-control" placeholder="https://...">
                     </div>
                     <div class="form-group" id="les-file-box" style="display:none;">
-                        <label>Dars video fayli (Telefon / Kompyuterdan, 100 MB gacha)</label>
+                        <label>Video fayl (100 MB gacha)</label>
                         <input type="file" id="les-file-input" class="form-control" accept="video/*" multiple>
                     </div>
                     <button type="button" id="add-les-btn" class="btn btn-success" onclick="addLesson()"><i class="fa-solid fa-upload"></i> Dars videosini qo'shish</button>
@@ -1257,7 +1231,7 @@
 
                 <!-- Tab 3: Kurslar -->
                 <div id="t-courses" class="admin-section card">
-                    <h3 style="margin-bottom: 12px; font-size: 1rem;">Kurs narxi va dars kunlarini qo'shish</h3>
+                    <h3 style="margin-bottom: 12px; font-size: 1rem;">Kurs narxi va dars kunlari</h3>
                     <div class="form-group">
                         <label>Kurs nomi</label>
                         <input type="text" id="c-name" class="form-control" placeholder="Masalan: CEFR Intensive">
@@ -1267,8 +1241,8 @@
                         <input type="text" id="c-price" class="form-control" placeholder="Masalan: 600 000 so'm / oy">
                     </div>
                     <div class="form-group">
-                        <label>Dars kunlari va vaqtlari (bir nechta guruh bo'lsa vergul bilan yozing)</label>
-                        <input type="text" id="c-days" class="form-control" placeholder="Masalan: Du-Chor-Ju 14:00, Se-Pay-Sha 16:00">
+                        <label>Dars kunlari (vergul bilan)</label>
+                        <input type="text" id="c-days" class="form-control" placeholder="Du-Chor-Ju 14:00, Se-Pay-Sha 16:00">
                     </div>
                     <button type="button" class="btn btn-success" onclick="addCourse()"><i class="fa-solid fa-plus"></i> Kursni saqlash</button>
                     <hr style="margin: 16px 0; border: 0; border-top: 1px solid var(--border);">
@@ -1283,51 +1257,51 @@
 
                 <!-- Tab 5: Telegram Bot -->
                 <div id="t-tgbot" class="admin-section card">
-                    <h3 style="margin-bottom: 10px; font-size: 1rem;">Telegram bot orqali avtomatik ariza yuborish</h3>
+                    <h3 style="margin-bottom: 10px; font-size: 1rem;">Telegram bot sozlamalari</h3>
                     <div class="form-group">
-                        <label>Telegram Bot Token (@BotFather dan)</label>
-                        <input type="text" id="tg-bot-token" class="form-control" placeholder="Masalan: 7123456789:AAHxyz...">
+                        <label>Bot Token</label>
+                        <input type="text" id="tg-bot-token" class="form-control">
                     </div>
                     <div class="form-group">
-                        <label>Qabul qiluvchi Telegram Chat ID</label>
-                        <input type="text" id="tg-chat-id" class="form-control" placeholder="Masalan: 548192034 yoki -1001234567890">
+                        <label>Chat ID</label>
+                        <input type="text" id="tg-chat-id" class="form-control">
                     </div>
                     <div style="display:flex; flex-direction:column; gap:8px;">
-                        <button type="button" class="btn btn-primary" onclick="saveTgBot()"><i class="fa-solid fa-save"></i> Bot sozlamalarini saqlash</button>
-                        <button type="button" class="btn btn-tg" onclick="testTgBot()"><i class="fa-brands fa-telegram"></i> Test xabar yuborish</button>
+                        <button type="button" class="btn btn-primary" onclick="saveTgBot()"><i class="fa-solid fa-save"></i> Saqlash</button>
+                        <button type="button" class="btn btn-tg" onclick="testTgBot()"><i class="fa-brands fa-telegram"></i> Test xabar</button>
                     </div>
                 </div>
 
                 <!-- Tab 6: Aloqa -->
                 <div id="t-contact" class="admin-section card">
-                    <h3 style="margin-bottom: 12px; font-size: 1rem;">Admin aloqa ma'lumotlari</h3>
+                    <h3 style="margin-bottom: 12px; font-size: 1rem;">Aloqa ma'lumotlari</h3>
                     <div class="form-group">
-                        <label>Telefon raqam</label>
-                        <input type="text" id="ct-tel" class="form-control" placeholder="+998901234567">
+                        <label>Telefon</label>
+                        <input type="text" id="ct-tel" class="form-control">
                     </div>
                     <div class="form-group">
-                        <label>Telegram username (@ belgisiz)</label>
-                        <input type="text" id="ct-tg" class="form-control" placeholder="ulugbek_academy">
+                        <label>Telegram username</label>
+                        <input type="text" id="ct-tg" class="form-control">
                     </div>
                     <div class="form-group">
-                        <label>Instagram username (@ belgisiz)</label>
-                        <input type="text" id="ct-ig" class="form-control" placeholder="ulugbek_academy">
+                        <label>Instagram username</label>
+                        <input type="text" id="ct-ig" class="form-control">
                     </div>
                     <button type="button" class="btn btn-primary" onclick="saveContact()"><i class="fa-solid fa-save"></i> Saqlash</button>
                 </div>
 
                 <!-- Tab 7: Parol -->
                 <div id="t-pass" class="admin-section card">
-                    <h3 style="margin-bottom: 12px; font-size: 1rem;">Admin panel parolini o'zgartirish</h3>
+                    <h3 style="margin-bottom: 12px; font-size: 1rem;">Parolni o'zgartirish</h3>
                     <div class="form-group">
                         <label>Yangi parol</label>
-                        <input type="password" id="new-pass" class="form-control" placeholder="Kamida 4 belgi...">
+                        <input type="password" id="new-pass" class="form-control">
                     </div>
                     <div class="form-group">
-                        <label>Yangi parolni tasdiqlang</label>
-                        <input type="password" id="new-pass-2" class="form-control" placeholder="Parolni qayta kiriting...">
+                        <label>Tasdiqlang</label>
+                        <input type="password" id="new-pass-2" class="form-control">
                     </div>
-                    <button type="button" class="btn btn-primary" onclick="updatePassword()"><i class="fa-solid fa-key"></i> Parolni yangilash</button>
+                    <button type="button" class="btn btn-primary" onclick="updatePassword()"><i class="fa-solid fa-key"></i> Yangilash</button>
                 </div>
 
                 <button type="button" class="btn btn-danger" style="width: 100%; max-width:680px; margin: 6px auto 0; display:flex;" onclick="logoutAdmin()">
@@ -1398,7 +1372,12 @@
             const titles = ['Book 1', 'Book 2', 'Book 3', 'Book 4', 'Book 5'];
             return titles.map((title) => ({
                 title,
-                tests: Array.from({ length: 10 }, () => ({ listening: '', reading: '' }))
+                tests: Array.from({ length: 10 }, () => ({
+                    listening: '',
+                    reading: '',
+                    listeningHtml: '',
+                    readingHtml: ''
+                }))
             }));
         }
 
@@ -1412,11 +1391,7 @@
             ],
             lessons: [],
             books: createDefaultBooks(),
-            contacts: {
-                tel: '+998901234567',
-                tg: 'ulugbek_academy',
-                ig: 'ulugbek_academy'
-            },
+            contacts: { tel: '+998901234567', tg: 'ulugbek_academy', ig: 'ulugbek_academy' },
             tgBot: { token: '', chatId: '' },
             applications: []
         };
@@ -1437,7 +1412,9 @@
                 const srcTests = Array.isArray(srcBook.tests) ? srcBook.tests : [];
                 const tests = Array.from({ length: 10 }, (_, tIdx) => ({
                     listening: (srcTests[tIdx]?.listening || '').trim(),
-                    reading: (srcTests[tIdx]?.reading || '').trim()
+                    reading: (srcTests[tIdx]?.reading || '').trim(),
+                    listeningHtml: (srcTests[tIdx]?.listeningHtml || '').trim(),
+                    readingHtml: (srcTests[tIdx]?.readingHtml || '').trim()
                 }));
                 return { title, tests };
             });
@@ -1590,26 +1567,41 @@
             renderBooksSection();
         }
 
+        function openBookSkillTest(bIdx, tIdx, skill) {
+            const book = db.books[bIdx];
+            const test = book?.tests?.[tIdx];
+            if (!test) return;
+
+            const htmlCode = skill === 'listening' ? test.listeningHtml : test.readingHtml;
+            const url = skill === 'listening' ? test.listening : test.reading;
+            const title = `${book.title} — Test ${tIdx + 1} (${skill === 'listening' ? 'Listening' : 'Reading'})`;
+
+            if (htmlCode) {
+                openInAppViewer('html', htmlCode, title, url || '');
+            } else if (url) {
+                openInAppViewer('link', encodeURIComponent(url), title, encodeURIComponent(url));
+            }
+        }
+
         function renderBooksSection() {
             const booksContainer = document.getElementById('books-container');
             booksContainer.innerHTML = db.books.map((book, bIdx) => {
                 const isOpen = openBookIndex === bIdx;
-                const activeCount = book.tests.reduce((acc, t) => acc + (t.listening ? 1 : 0) + (t.reading ? 1 : 0), 0);
+                const activeCount = book.tests.reduce((acc, t) =>
+                    acc + ((t.listeningHtml || t.listening) ? 1 : 0) + ((t.readingHtml || t.reading) ? 1 : 0), 0);
 
                 const cardsHtml = book.tests.map((test, tIdx) => {
-                    const hasL = Boolean(test.listening);
-                    const hasR = Boolean(test.reading);
-                    const lTitle = escapeJsSingle(`${book.title} — Test ${tIdx + 1} (Listening)`);
-                    const rTitle = escapeJsSingle(`${book.title} — Test ${tIdx + 1} (Reading)`);
+                    const hasL = Boolean(test.listeningHtml || test.listening);
+                    const hasR = Boolean(test.readingHtml || test.reading);
                     return `
                         <div class="test-card">
                             <div class="test-card-header">Test ${tIdx + 1}</div>
                             <div class="test-card-links">
-                                <button type="button" class="test-skill-link ${hasL ? '' : 'disabled'}" ${hasL ? `onclick="openInAppViewer('link', '${encodeURIComponent(test.listening)}', '${lTitle}', '${encodeURIComponent(test.listening)}')"` : 'disabled'}>
+                                <button type="button" class="test-skill-link ${hasL ? '' : 'disabled'}" ${hasL ? `onclick="openBookSkillTest(${bIdx}, ${tIdx}, 'listening')"` : 'disabled'}>
                                     <span><i class="fa-solid fa-headphones"></i> Listening</span>
                                     <i class="fa-solid fa-circle status-dot"></i>
                                 </button>
-                                <button type="button" class="test-skill-link reading ${hasR ? '' : 'disabled'}" ${hasR ? `onclick="openInAppViewer('link', '${encodeURIComponent(test.reading)}', '${rTitle}', '${encodeURIComponent(test.reading)}')"` : 'disabled'}>
+                                <button type="button" class="test-skill-link reading ${hasR ? '' : 'disabled'}" ${hasR ? `onclick="openBookSkillTest(${bIdx}, ${tIdx}, 'reading')"` : 'disabled'}>
                                     <span><i class="fa-solid fa-book-open"></i> Reading</span>
                                     <i class="fa-solid fa-circle status-dot"></i>
                                 </button>
@@ -1622,7 +1614,7 @@
                         <button type="button" class="book-accordion-header" onclick="toggleBookAccordion(${bIdx})" aria-expanded="${isOpen}">
                             <div class="book-header-left">
                                 <span class="book-title-text">${book.title}</span>
-                                <span class="book-meta-pill">10 test • ${activeCount} link</span>
+                                <span class="book-meta-pill">10 test • ${activeCount} tayyor</span>
                             </div>
                             <i class="fa-solid fa-chevron-down book-chevron"></i>
                         </button>
@@ -1640,22 +1632,11 @@
             const tIdx = Number(document.getElementById('adm-test-select').value || 0);
             if (!box || !label) return;
             box.classList.toggle('open', isTestEditorOpen);
-            label.innerHTML = `<i class="fa-solid fa-link" style="color:var(--emerald);"></i> Test ${tIdx + 1} linkini qo'shish / o'zgartirish`;
+            label.innerHTML = `<i class="fa-solid fa-code" style="color:var(--emerald);"></i> Test ${tIdx + 1} HTML kodini kiritish / o'zgartirish`;
         }
 
-        function toggleAdminTestEditor() {
-            isTestEditorOpen = !isTestEditorOpen;
-            applyAdminTestEditorState();
-        }
-
-        function closeAdminTestEditor() {
-            isTestEditorOpen = false;
-            applyAdminTestEditorState();
-        }
-
-        function onBookSelectChange() {
-            syncBookAdminFields();
-        }
+        function toggleAdminTestEditor() { isTestEditorOpen = !isTestEditorOpen; applyAdminTestEditorState(); }
+        function closeAdminTestEditor() { isTestEditorOpen = false; applyAdminTestEditorState(); }
 
         function syncBookAdminFields() {
             const bIdx = Number(document.getElementById('adm-book-select').value || 0);
@@ -1671,8 +1652,10 @@
             const bIdx = Number(document.getElementById('adm-book-select').value || 0);
             const tIdx = Number(document.getElementById('adm-test-select').value || 0);
             const test = db.books[bIdx]?.tests?.[tIdx];
-            document.getElementById('adm-test-listening').value = test?.listening || '';
-            document.getElementById('adm-test-reading').value = test?.reading || '';
+            document.getElementById('adm-test-listening-html').value = test?.listeningHtml || '';
+            document.getElementById('adm-test-reading-html').value = test?.readingHtml || '';
+            document.getElementById('adm-test-listening-url').value = test?.listening || '';
+            document.getElementById('adm-test-reading-url').value = test?.reading || '';
             applyAdminTestEditorState();
         }
 
@@ -1680,18 +1663,20 @@
             const book = db.books[bIdx];
             const el = document.getElementById('adm-book-summary');
             if (!book || !el) return;
-            el.innerHTML = book.tests.map((t, i) => `
-                <div class="list-row" style="padding:8px 10px;">
-                    <div>
-                        <b>Test ${i + 1}</b>
-                        <div style="font-size:0.75rem; color:var(--muted);">
-                            Listening: ${t.listening ? '<b style="color:var(--emerald);">Qo\'shilgan</b>' : "Yo'q"} •
-                            Reading: ${t.reading ? '<b style="color:var(--emerald);">Qo\'shilgan</b>' : "Yo'q"}
+            el.innerHTML = book.tests.map((t, i) => {
+                const lStatus = t.listeningHtml ? '<b style="color:var(--emerald);">HTML</b>' : (t.listening ? 'Link' : "Yo'q");
+                const rStatus = t.readingHtml ? '<b style="color:var(--emerald);">HTML</b>' : (t.reading ? 'Link' : "Yo'q");
+                return `
+                    <div class="list-row" style="padding:8px 10px;">
+                        <div>
+                            <b>Test ${i + 1}</b>
+                            <div style="font-size:0.75rem; color:var(--muted);">
+                                Listening: ${lStatus} • Reading: ${rStatus}
+                            </div>
                         </div>
-                    </div>
-                    <button type="button" class="btn btn-edit" onclick="selectTestForEdit(${i})"><i class="fa-solid fa-pen"></i></button>
-                </div>
-            `).join('');
+                        <button type="button" class="btn btn-edit" onclick="selectTestForEdit(${i})"><i class="fa-solid fa-pen"></i></button>
+                    </div>`;
+            }).join('');
         }
 
         function selectTestForEdit(tIdx) {
@@ -1699,7 +1684,7 @@
             isTestEditorOpen = true;
             syncBookTestLinks();
             document.getElementById('admin-test-editor').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-            document.getElementById('adm-test-listening').focus();
+            document.getElementById('adm-test-listening-html').focus();
         }
 
         async function saveBookTitle() {
@@ -1708,19 +1693,18 @@
             if (!title) return alert("Kitob nomi bo'sh bo'lmasin!");
             db.books[bIdx].title = title;
             const ok = await saveDB();
-            if (ok) {
-                syncBookAdminFields();
-                notify(`${title} nomi saqlandi`);
-            }
+            if (ok) { syncBookAdminFields(); notify(`${title} nomi saqlandi`); }
         }
 
         async function saveBookTestLinks() {
             const bIdx = Number(document.getElementById('adm-book-select').value || 0);
             const tIdx = Number(document.getElementById('adm-test-select').value || 0);
-            const listening = normalizeUrl(document.getElementById('adm-test-listening').value);
-            const reading = normalizeUrl(document.getElementById('adm-test-reading').value);
+            const listeningHtml = document.getElementById('adm-test-listening-html').value.trim();
+            const readingHtml = document.getElementById('adm-test-reading-html').value.trim();
+            const listening = normalizeUrl(document.getElementById('adm-test-listening-url').value);
+            const reading = normalizeUrl(document.getElementById('adm-test-reading-url').value);
 
-            db.books[bIdx].tests[tIdx] = { listening, reading };
+            db.books[bIdx].tests[tIdx] = { listening, reading, listeningHtml, readingHtml };
             openBookIndex = bIdx;
             const ok = await saveDB();
             if (ok) {
@@ -1751,8 +1735,7 @@
                 token: document.getElementById('tg-bot-token').value.trim(),
                 chatId: document.getElementById('tg-chat-id').value.trim()
             };
-            const ok = await saveDB();
-            if (ok) notify("Telegram bot sozlamalari saqlandi");
+            if (await saveDB()) notify("Telegram bot sozlamalari saqlandi");
         }
 
         async function testTgBot() {
@@ -1763,7 +1746,7 @@
             else alert("Xatolik: " + r.reason);
         }
 
-        /* VIDEO / MEDIA / TEST VIEWER */
+        /* VIDEO / MEDIA / HTML TEST VIEWER */
         function formatMediaUrl(url) {
             const u = normalizeUrl(url);
             if (!u) return '';
@@ -1797,13 +1780,27 @@
             return `<div class="link-thumb-placeholder"><i class="${icon}" style="font-size: 2rem;"></i><span>${label} • Ilova ichida ochish</span></div><div class="play-overlay-btn"><i class="fa-solid fa-play"></i></div>`;
         }
 
-        function openInAppViewer(kind, encodedSrc, title, encodedRawUrl = '') {
-            const src = decodeURIComponent(encodedSrc);
-            const rawUrl = encodedRawUrl ? decodeURIComponent(encodedRawUrl) : '';
+        function openInAppViewer(kind, payload, title, rawUrl = '') {
             const modal = document.getElementById('mediaViewer');
             document.getElementById('viewerTitle').textContent = title || 'Media';
             const extLink = document.getElementById('viewerExternalLink');
-            const externalTarget = rawUrl || (!src.startsWith('data:') ? src : '');
+            const stageEl = document.getElementById('viewerStage');
+            stageEl.innerHTML = '';
+
+            if (kind === 'html') {
+                extLink.style.display = 'none';
+                const iframe = document.createElement('iframe');
+                iframe.setAttribute('title', title || 'Test');
+                iframe.setAttribute('allow', 'autoplay; clipboard-write; encrypted-media; picture-in-picture; microphone; camera');
+                iframe.srcdoc = payload;
+                stageEl.appendChild(iframe);
+                modal.classList.add('open');
+                return;
+            }
+
+            const src = decodeURIComponent(payload);
+            const decodedRawUrl = rawUrl ? decodeURIComponent(rawUrl) : '';
+            const externalTarget = decodedRawUrl || (!src.startsWith('data:') ? src : '');
             if (externalTarget) {
                 extLink.href = externalTarget;
                 extLink.style.display = 'inline-flex';
@@ -1811,12 +1808,10 @@
                 extLink.style.display = 'none';
             }
 
-            const stageEl = document.getElementById('viewerStage');
             if (kind === 'image') {
                 stageEl.innerHTML = `<img src="${src}" alt="${title}">`;
             } else if (kind === 'link') {
-                const embedSrc = formatMediaUrl(src);
-                stageEl.innerHTML = `<iframe src="${embedSrc}" title="${title}" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share; microphone; camera"></iframe>`;
+                stageEl.innerHTML = `<iframe src="${formatMediaUrl(src)}" title="${title}" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share; microphone; camera"></iframe>`;
             } else if (isDirectVideoFileSrc(src)) {
                 stageEl.innerHTML = `<video src="${src}" controls autoplay playsinline></video>`;
             } else {
