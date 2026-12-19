@@ -204,7 +204,6 @@
             margin-right: auto;
         }
 
-        /* KITOBLAR (ACCORDION + JUMPINTO USLUBIDAGI) SAHIFA */
         .books-list-wrap { display: flex; flex-direction: column; gap: 12px; }
 
         .book-accordion {
@@ -308,7 +307,6 @@
         .test-skill-link i.status-dot { font-size: 0.66rem; color: var(--emerald); }
         .test-skill-link.disabled i.status-dot { color: #CBD5E1; }
 
-        /* ADMIN ACCORDION / TEST TAHRIRLASH BLOKI */
         .admin-test-editor-toggle {
             width: 100%;
             background: #F8FAFC;
@@ -358,7 +356,6 @@
             border-color: #60A5FA;
         }
 
-        /* BOSHQA BO'LIMLAR */
         .cert-marquee-box {
             background: var(--card);
             border: 1px solid var(--border);
@@ -798,6 +795,7 @@
 
         .hint-note { font-size: 0.74rem; color: var(--muted); margin-top: 4px; line-height: 1.4; }
 
+        /* RESPONSIVE VIEWER MODAL */
         .viewer-modal {
             display: none;
             position: fixed;
@@ -807,18 +805,21 @@
             z-index: 1500;
             justify-content: center;
             align-items: center;
-            padding: 14px;
+            padding: 12px;
         }
 
         .viewer-modal.open { display: flex; }
 
         .viewer-box {
             width: 100%;
-            max-width: 980px;
+            max-width: 1280px;
+            height: 92vh;
             background: #111827;
             border: 1px solid rgba(255, 255, 255, 0.12);
-            border-radius: 18px;
+            border-radius: 16px;
             overflow: hidden;
+            display: flex;
+            flex-direction: column;
             box-shadow: 0 24px 50px rgba(0, 0, 0, 0.5);
         }
 
@@ -831,6 +832,7 @@
             background: rgba(255, 255, 255, 0.04);
             border-bottom: 1px solid rgba(255, 255, 255, 0.08);
             color: #F8FAFC;
+            flex-shrink: 0;
         }
 
         .viewer-title { font-size: 0.9rem; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -869,8 +871,8 @@
 
         .viewer-stage {
             width: 100%;
-            height: 80vh;
-            min-height: 440px;
+            flex: 1;
+            min-height: 0;
             background: #050811;
             display: flex;
             align-items: center;
@@ -880,6 +882,17 @@
         .viewer-stage img { width: 100%; height: 100%; object-fit: contain; display: block; }
         .viewer-stage video { width: 100%; height: 100%; display: block; background: #000000; }
         .viewer-stage iframe { width: 100%; height: 100%; border: none; display: block; background: #FFFFFF; }
+
+        @media (max-width: 640px) {
+            .viewer-modal { padding: 0; }
+            .viewer-box {
+                width: 100vw;
+                height: 100dvh;
+                max-width: none;
+                border-radius: 0;
+                border: none;
+            }
+        }
 
         .toast {
             display: none;
@@ -993,7 +1006,7 @@
             <div id="lessons-list" class="lessons-stack"></div>
         </div>
 
-        <!-- 4. KITOBLAR (5 TA KITOB x 10 TA TEST: FAQAT LISTENING VA READING) -->
+        <!-- 4. KITOBLAR -->
         <div id="page-books" class="page">
             <div class="hero-heading">
                 <h2>CEFR Listening va Reading kitoblar</h2>
@@ -1071,7 +1084,7 @@
                     <button class="admin-tab" onclick="switchTab('t-pass', this)">Parol</button>
                 </div>
 
-                <!-- Tab 0: Kitoblar (Listening / Reading HTML kod) -->
+                <!-- Tab 0: Kitoblar -->
                 <div id="t-books" class="admin-section active card">
                     <h3 style="margin-bottom: 12px; font-size: 1rem;">CEFR Kitoblar — Listening va Reading HTML kod joylash</h3>
 
@@ -1096,7 +1109,6 @@
 
                     <hr style="margin: 14px 0; border: 0; border-top: 1px solid var(--border);">
 
-                    <!-- Yig'ilib-ochiladigan test HTML bloki -->
                     <div id="admin-test-editor" class="admin-test-editor">
                         <button type="button" class="admin-test-editor-toggle" onclick="toggleAdminTestEditor()">
                             <span id="admin-test-editor-label">
@@ -1151,7 +1163,7 @@
                     <div id="adm-book-summary"></div>
                 </div>
 
-                <!-- Tab 1: Natija videosi va boshqa natijalar -->
+                <!-- Tab 1: Natija videosi -->
                 <div id="t-results" class="admin-section card">
                     <h3 style="margin-bottom: 12px; font-size: 1rem;">Natija videosi va boshqa natijalarni yuklash</h3>
                     <div class="form-group">
@@ -1202,7 +1214,7 @@
                     <div id="adm-results"></div>
                 </div>
 
-                <!-- Tab 2: Dars jarayonidan videolar -->
+                <!-- Tab 2: Darslar -->
                 <div id="t-lessons" class="admin-section card">
                     <h3 style="margin-bottom: 12px; font-size: 1rem;">Dars jarayonidan videolar yuklash</h3>
                     <div class="form-group">
@@ -1255,7 +1267,7 @@
                     <div id="adm-apps"></div>
                 </div>
 
-                <!-- Tab 5: Telegram Bot -->
+                <!-- Tab 5: TG Bot -->
                 <div id="t-tgbot" class="admin-section card">
                     <h3 style="margin-bottom: 10px; font-size: 1rem;">Telegram bot sozlamalari</h3>
                     <div class="form-group">
@@ -1561,7 +1573,6 @@
             return String(str || '').replace(/\\/g, '\\\\').replace(/'/g, "\\'");
         }
 
-        /* KITOBLAR ACCORDION */
         function toggleBookAccordion(bIdx) {
             openBookIndex = (openBookIndex === bIdx) ? -1 : bIdx;
             renderBooksSection();
@@ -1625,7 +1636,6 @@
             }).join('');
         }
 
-        /* ADMIN KITOBLAR FUNKSIYALARI */
         function applyAdminTestEditorState() {
             const box = document.getElementById('admin-test-editor');
             const label = document.getElementById('admin-test-editor-label');
@@ -1715,7 +1725,6 @@
             }
         }
 
-        /* TELEGRAM BOT */
         async function sendTelegramMessage(messageText) {
             const token = (db.tgBot?.token || '').trim();
             const chatId = (db.tgBot?.chatId || '').trim();
@@ -1746,7 +1755,6 @@
             else alert("Xatolik: " + r.reason);
         }
 
-        /* VIDEO / MEDIA / HTML TEST VIEWER */
         function formatMediaUrl(url) {
             const u = normalizeUrl(url);
             if (!u) return '';
@@ -1791,7 +1799,10 @@
                 extLink.style.display = 'none';
                 const iframe = document.createElement('iframe');
                 iframe.setAttribute('title', title || 'Test');
+                iframe.setAttribute('scrolling', 'yes');
                 iframe.setAttribute('allow', 'autoplay; clipboard-write; encrypted-media; picture-in-picture; microphone; camera');
+                iframe.style.width = '100%';
+                iframe.style.height = '100%';
                 iframe.srcdoc = payload;
                 stageEl.appendChild(iframe);
                 modal.classList.add('open');
@@ -1811,13 +1822,13 @@
             if (kind === 'image') {
                 stageEl.innerHTML = `<img src="${src}" alt="${title}">`;
             } else if (kind === 'link') {
-                stageEl.innerHTML = `<iframe src="${formatMediaUrl(src)}" title="${title}" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share; microphone; camera"></iframe>`;
+                stageEl.innerHTML = `<iframe src="${formatMediaUrl(src)}" title="${title}" scrolling="yes" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share; microphone; camera"></iframe>`;
             } else if (isDirectVideoFileSrc(src)) {
                 stageEl.innerHTML = `<video src="${src}" controls autoplay playsinline></video>`;
             } else {
                 const sep = src.includes('?') ? '&' : '?';
                 const autoSrc = src.includes('youtube.com/embed') ? `${src}${sep}autoplay=1&rel=0` : src;
-                stageEl.innerHTML = `<iframe src="${autoSrc}" title="${title}" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>`;
+                stageEl.innerHTML = `<iframe src="${autoSrc}" title="${title}" scrolling="yes" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>`;
             }
             modal.classList.add('open');
         }
